@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e19">
+    <meta name="description" content="S.O.L.A.R. personal assistant interface">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="solar-icon.svg" type="image/svg+xml">
+    <title>S.O.L.A.R. AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MAIN INTERFACE -->
+    <div class="dashboard">
+
+        <!-- HEADER -->
+        <header class="topbar">
+            <div class="logo">
+                S.O.L.A.R.
+                <span>AI SYSTEM</span>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- CLOCK -->
+            <section class="clock-panel">
+                <div id="clock">00:00:00</div>
+                <div id="date">Loading date...</div>
+            </section>
+
+
+            <!-- AI CORE -->
+            <section class="core-panel">
+
+                <div class="core-label">
+                    CENTRAL AI CORE
+                </div>
+
+                <div class="reactor">
+                    <div class="reactor-ring ring-one"></div>
+                    <div class="reactor-ring ring-two"></div>
+                    <div class="reactor-center">
+                        S
+                    </div>
+                </div>
+
+                <div class="core-status">
+                    AWAITING COMMAND
+                </div>
+
+            </section>
+
+
+            <!-- SYSTEM INFORMATION -->
+            <section class="system-panel">
+
+                <h2>SYSTEM MONITOR</h2>
+
+                <div class="system-item">
+                    <span>CPU STATUS</span>
+                    <span id="cpu">STANDBY</span>
+                </div>
+
+                <div class="system-item">
+                    <span>MEMORY</span>
+                    <span id="memory">READY</span>
+                </div>
+
+                <div class="system-item">
+                    <span>NETWORK</span>
+                    <span id="network">CONNECTED</span>
+                </div>
+
+                <div class="system-item">
+                    <span>AI STATUS</span>
+                    <span id="ai-status">OFFLINE</span>
+                </div>
+
+            </section>
+
+
+            <!-- ASSISTANT CHAT -->
+            <section class="assistant-panel">
+
+                <h2>S.O.L.A.R. COMMUNICATION</h2>
+
+                <div class="chat-window" id="chat-window">
+                    <div class="message system-message">
+                        S.O.L.A.R.: Interface initialized.
+                        Awaiting user input.
+                    </div>
+                </div>
+
+                <div class="input-area">
+
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Enter a command..."
+                    >
+
+                    <button id="send-button">
+                        SEND
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            S.O.L.A.R. SYSTEMS
+            <span>VERSION 0.1</span>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./service-worker.js").catch(console.error);
+        });
+      }
+    </script>
+
+</body>
+</html>

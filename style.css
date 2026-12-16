@@ -1,0 +1,335 @@
+
+/* =================================
+   S.O.L.A.R. AI SYSTEM
+   MAIN INTERFACE STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080e19;
+    color: #dceeff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* MAIN DASHBOARD */
+
+.dashboard {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    background:
+        linear-gradient(
+            rgba(8, 14, 25, 0.95),
+            rgba(8, 14, 25, 0.98)
+        );
+}
+
+/* HEADER */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    border-bottom: 1px solid #16465c;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #42d9ff;
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: #8299ad;
+    margin-top: 5px;
+}
+
+.system-status {
+    font-size: 10px;
+    color: #42e6b1;
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #42e6b1;
+    border-radius: 50%;
+    margin-right: 6px;
+    box-shadow: 0 0 10px #42e6b1;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CLOCK */
+
+.clock-panel {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+#clock {
+    font-size: 36px;
+    font-weight: bold;
+    color: #42d9ff;
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #167a9e;
+}
+
+#date {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #8299ad;
+}
+
+/* AI CORE */
+
+.core-panel {
+    text-align: center;
+    padding: 25px 10px;
+    margin: 15px 0;
+    background: rgba(15, 35, 53, 0.45);
+    border: 1px solid #16465c;
+    border-radius: 12px;
+}
+
+.core-label {
+    font-size: 12px;
+    color: #42d9ff;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+/* REACTOR */
+
+.reactor {
+    width: 180px;
+    height: 180px;
+    margin: auto;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reactor-ring {
+    position: absolute;
+    border: 2px solid #26cfff;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #1687a8;
+}
+
+.ring-one {
+    width: 170px;
+    height: 170px;
+    border-top-color: #ffb84d;
+    animation: rotate 8s linear infinite;
+}
+
+.ring-two {
+    width: 135px;
+    height: 135px;
+    border-bottom-color: #ffb84d;
+    animation: rotate 5s linear infinite reverse;
+}
+
+.reactor-center {
+    width: 95px;
+    height: 95px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #164b66,
+        #091522
+    );
+    color: #64e5ff;
+    font-size: 42px;
+    font-weight: bold;
+    box-shadow: 0 0 30px #1687a8;
+}
+
+.core-status {
+    margin-top: 25px;
+    color: #ffb84d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* SYSTEM MONITOR */
+
+.system-panel,
+.assistant-panel {
+    background: rgba(15, 35, 53, 0.55);
+    border: 1px solid #16465c;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #42d9ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.system-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px solid #183347;
+    font-size: 11px;
+}
+
+.system-item span:last-child {
+    color: #ffb84d;
+}
+
+/* CHAT WINDOW */
+
+.chat-window {
+    height: 180px;
+    overflow-y: auto;
+    background: #080f1b;
+    border: 1px solid #183b50;
+    border-radius: 7px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.message {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.system-message {
+    color: #42d9ff;
+}
+
+/* INPUT AREA */
+
+.input-area {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    background: #101e2c;
+    border: 1px solid #24546b;
+    border-radius: 5px;
+    padding: 13px;
+    color: white;
+    outline: none;
+    font-size: 13px;
+}
+
+input:focus {
+    border-color: #42d9ff;
+}
+
+button {
+    background: #123e54;
+    color: #42d9ff;
+    border: 1px solid #42d9ff;
+    border-radius: 5px;
+    padding: 12px 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    background: #20617c;
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    padding: 15px 5px;
+    border-top: 1px solid #16465c;
+    color: #627e94;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* ANIMATIONS */
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* MOBILE / TABLET ADJUSTMENTS */
+
+@media (max-width: 500px) {
+
+    .dashboard {
+        padding: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .system-status {
+        font-size: 8px;
+    }
+
+    #clock {
+        font-size: 30px;
+    }
+
+    .reactor {
+        width: 160px;
+        height: 160px;
+    }
+
+    .ring-one {
+        width: 150px;
+        height: 150px;
+    }
+
+    .ring-two {
+        width: 120px;
+        height: 120px;
+    }
+
+    .reactor-center {
+        width: 85px;
+        height: 85px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
